@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eventify: discover upcoming concerts, conferences, workshops and festivals, check ticket prices and register online.">
+  <title>Eventify | Discover Events. Create Memories.</title>
+
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <i class="bi bi-calendar-event-fill text-primary" aria-hidden="true"></i> Eventify
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-lg-auto mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Explore Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex flex-column flex-lg-row gap-2">
+          <a href="#" class="btn btn-outline-primary">Login</a>
+          <a href="#" class="btn btn-primary">Create Account</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="home">
+
+    
+    <section class="hero bg-light py-5">
+      <div class="container py-lg-4">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <span class="badge bg-secondary mb-3">Over 500 events every month</span>
+            <h1 class="display-4 fw-bold mb-3">Discover Events. <span class="text-primary">Create Memories.</span></h1>
+            <p class="lead text-muted mb-4">From music festivals to tech summits, find upcoming events near you, check ticket prices and register in minutes.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#events" class="btn btn-primary btn-lg">Explore Events</a>
+              <a href="#organizer" class="btn btn-secondary btn-lg">Host an Event</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20800%20600%22%20width=%22800%22%20height=%22600%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%236546D7%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23ff8a45%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22scr%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ff8a45%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%236546D7%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22800%22%20height=%22600%22%20fill=%22url(%23s)%22/%3E%3Cpolygon%20points=%22120,60%20180,60%20250,470%20-30,470%22%20fill=%22%23fff%22%20opacity=%22.13%22/%3E%3Cpolygon%20points=%22300,60%20360,60%20470,470%20190,470%22%20fill=%22%23fff%22%20opacity=%22.13%22/%3E%3Cpolygon%20points=%22480,60%20540,60%20680,470%20400,470%22%20fill=%22%23fff%22%20opacity=%22.13%22/%3E%3Cpolygon%20points=%22640,60%20700,60%20880,470%20600,470%22%20fill=%22%23fff%22%20opacity=%22.13%22/%3E%3Crect%20x=%2290%22%20y=%2240%22%20width=%22620%22%20height=%2222%22%20rx=%228%22%20fill=%22%2317132a%22/%3E%3Ccircle%20cx=%22150%22%20cy=%2278%22%20r=%2214%22%20fill=%22%23ffd9b8%22/%3E%3Ccircle%20cx=%22320%22%20cy=%2278%22%20r=%2214%22%20fill=%22%23ffd9b8%22/%3E%3Ccircle%20cx=%22490%22%20cy=%2278%22%20r=%2214%22%20fill=%22%23ffd9b8%22/%3E%3Ccircle%20cx=%22650%22%20cy=%2278%22%20r=%2214%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22190%22%20y=%22250%22%20width=%22420%22%20height=%22190%22%20rx=%2210%22%20fill=%22%231c1738%22/%3E%3Crect%20x=%22215%22%20y=%22270%22%20width=%22370%22%20height=%22130%22%20rx=%226%22%20fill=%22url(%23scr)%22/%3E%3Ccircle%20cx=%22400%22%20cy=%22335%22%20r=%2246%22%20fill=%22%23fff%22%20opacity=%22.18%22/%3E%3Cpath%20d=%22M382%20312%20v46%20l40%20-23z%22%20fill=%22%23fff%22/%3E%3Crect%20y=%22440%22%20width=%22800%22%20height=%22160%22%20fill=%22%2314102a%22/%3E%3Ccircle%20cx=%22147%22%20cy=%22450%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22133%22%20y=%22461%22%20width=%2229%22%20height=%22130%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2274%22%20cy=%22460%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2260%22%20y=%22471%22%20width=%2229%22%20height=%22120%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M84%20482%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22493%22%20cy=%22448%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22479%22%20y=%22459%22%20width=%2229%22%20height=%22132%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M483%20470%20l-14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22106%22%20cy=%22453%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2292%22%20y=%22464%22%20width=%2229%22%20height=%22127%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M116%20475%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22453%22%20cy=%22449%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22439%22%20y=%22460%22%20width=%2229%22%20height=%22131%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2212%22%20cy=%22446%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22-2%22%20y=%22457%22%20width=%2229%22%20height=%22134%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M2%20468%20l-14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22615%22%20cy=%22465%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22601%22%20y=%22476%22%20width=%2229%22%20height=%22115%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2241%22%20cy=%22468%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2227%22%20y=%22479%22%20width=%2229%22%20height=%22112%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M31%20490%20l-14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22400%22%20cy=%22447%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22386%22%20y=%22458%22%20width=%2229%22%20height=%22133%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M410%20469%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22753%22%20cy=%22468%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22739%22%20y=%22479%22%20width=%2229%22%20height=%22112%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22458%22%20cy=%22453%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22444%22%20y=%22464%22%20width=%2229%22%20height=%22127%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22363%22%20cy=%22461%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22349%22%20y=%22472%22%20width=%2229%22%20height=%22119%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22789%22%20cy=%22454%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22775%22%20y=%22465%22%20width=%2229%22%20height=%22126%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2232%22%20cy=%22455%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2218%22%20y=%22466%22%20width=%2229%22%20height=%22125%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22579%22%20cy=%22448%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22565%22%20y=%22459%22%20width=%2229%22%20height=%22132%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M589%20470%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22133%22%20cy=%22445%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22119%22%20y=%22456%22%20width=%2229%22%20height=%22135%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M143%20467%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22529%22%20cy=%22442%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22515%22%20y=%22453%22%20width=%2229%22%20height=%22138%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22204%22%20cy=%22459%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22190%22%20y=%22470%22%20width=%2229%22%20height=%22121%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M214%20481%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22527%22%20cy=%22456%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22513%22%20y=%22467%22%20width=%2229%22%20height=%22124%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2245%22%20cy=%22453%22%20r=%2212%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2231%22%20y=%22464%22%20width=%2229%22%20height=%22127%22%20rx=%2213%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M55%20475%20l14%20-39%22%20stroke=%22%230b0818%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22434%22%20cy=%22500%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22415%22%20y=%22515%22%20width=%2239%22%20height=%22140%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M444%20522%20l14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%2298%22%20cy=%22483%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%2279%22%20y=%22498%22%20width=%2239%22%20height=%22157%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%22120%22%20cy=%22501%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22101%22%20y=%22516%22%20width=%2239%22%20height=%22139%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%22412%22%20cy=%22488%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22393%22%20y=%22503%22%20width=%2239%22%20height=%22152%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%2240%22%20cy=%22481%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%2221%22%20y=%22496%22%20width=%2239%22%20height=%22159%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M50%20503%20l14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22672%22%20cy=%22501%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22653%22%20y=%22516%22%20width=%2239%22%20height=%22139%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M662%20523%20l-14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%2222%22%20cy=%22499%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%223%22%20y=%22514%22%20width=%2239%22%20height=%22141%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%22571%22%20cy=%22497%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22552%22%20y=%22512%22%20width=%2239%22%20height=%22143%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M581%20519%20l14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22601%22%20cy=%22489%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22582%22%20y=%22504%22%20width=%2239%22%20height=%22151%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%22285%22%20cy=%22476%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22266%22%20y=%22491%22%20width=%2239%22%20height=%22164%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%22756%22%20cy=%22511%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22737%22%20y=%22526%22%20width=%2239%22%20height=%22129%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M746%20533%20l-14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22541%22%20cy=%22476%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22522%22%20y=%22491%22%20width=%2239%22%20height=%22164%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M531%20498%20l-14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22502%22%20cy=%22488%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22483%22%20y=%22503%22%20width=%2239%22%20height=%22152%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Ccircle%20cx=%22214%22%20cy=%22479%22%20r=%2216%22%20fill=%22%2307050f%22/%3E%3Crect%20x=%22195%22%20y=%22494%22%20width=%2239%22%20height=%22161%22%20rx=%2218%22%20fill=%22%2307050f%22/%3E%3Cpath%20d=%22M224%20501%20l14%20-51%22%20stroke=%22%2307050f%22%20stroke-width=%2210%22%20stroke-linecap=%22round%22/%3E%3C/svg%3E" class="img-fluid rounded-4 shadow-lg hero-img" alt="Illustration of a concert stage with bright lights and a cheering crowd" width="800" height="600">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="categories" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Explore Events by Category</h2>
+          <p class="text-muted">Pick a category to find events that match your interests.</p>
+        </div>
+        <div class="row g-4">
+        <div class="col-lg-2 col-md-4 col-6">
+          <a href="#events" class="category-card card h-100 text-center text-decoration-none border-0 shadow-sm">
+            <div class="card-body">
+              <span class="icon-circle mb-3"><i class="bi bi-music-note-beamed" aria-hidden="true"></i></span>
+              <h3 class="h6 card-title">Music &amp; Concerts</h3>
+              <p class="small text-muted mb-0">Live bands, DJs and festivals.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <a href="#events" class="category-card card h-100 text-center text-decoration-none border-0 shadow-sm">
+            <div class="card-body">
+              <span class="icon-circle mb-3"><i class="bi bi-cpu" aria-hidden="true"></i></span>
+              <h3 class="h6 card-title">Technology &amp; Workshops</h3>
+              <p class="small text-muted mb-0">Hands-on tech and coding sessions.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <a href="#events" class="category-card card h-100 text-center text-decoration-none border-0 shadow-sm">
+            <div class="card-body">
+              <span class="icon-circle mb-3"><i class="bi bi-briefcase" aria-hidden="true"></i></span>
+              <h3 class="h6 card-title">Business Conferences</h3>
+              <p class="small text-muted mb-0">Network with founders and leaders.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <a href="#events" class="category-card card h-100 text-center text-decoration-none border-0 shadow-sm">
+            <div class="card-body">
+              <span class="icon-circle mb-3"><i class="bi bi-trophy" aria-hidden="true"></i></span>
+              <h3 class="h6 card-title">Sports Events</h3>
+              <p class="small text-muted mb-0">Marathons, tournaments and fun runs.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <a href="#events" class="category-card card h-100 text-center text-decoration-none border-0 shadow-sm">
+            <div class="card-body">
+              <span class="icon-circle mb-3"><i class="bi bi-palette" aria-hidden="true"></i></span>
+              <h3 class="h6 card-title">Art &amp; Entertainment</h3>
+              <p class="small text-muted mb-0">Exhibitions, theatre and comedy.</p>
+            </div>
+          </a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <a href="#events" class="category-card card h-100 text-center text-decoration-none border-0 shadow-sm">
+            <div class="card-body">
+              <span class="icon-circle mb-3"><i class="bi bi-cup-hot" aria-hidden="true"></i></span>
+              <h3 class="h6 card-title">Food Festivals</h3>
+              <p class="small text-muted mb-0">Street food and chef specials.</p>
+            </div>
+          </a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="events" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Upcoming Events</h2>
+          <p class="text-muted">Book your spot at these popular events before tickets run out.</p>
+        </div>
+        <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <article class="card event-card h-100 border-0 shadow-sm">
+            <div class="event-media">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20400%22%20width=%22600%22%20height=%22400%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23211d35%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%233c2f8f%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id=%22sc%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%236546D7%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%232a7bff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22600%22%20height=%22400%22%20fill=%22url(%23s)%22/%3E%3Ccircle%20cx=%2277%22%20cy=%2243%22%20r=%222%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22389%22%20cy=%22233%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22335%22%20cy=%2284%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%2256%22%20cy=%22168%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22461%22%20cy=%22183%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22541%22%20cy=%22115%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22534%22%20cy=%2288%22%20r=%222%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%2248%22%20cy=%22113%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22346%22%20cy=%22252%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22453%22%20cy=%22248%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22201%22%20cy=%2280%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%2244%22%20cy=%2265%22%20r=%224%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22197%22%20cy=%2254%22%20r=%224%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22546%22%20cy=%22192%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22476%22%20cy=%22223%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22557%22%20cy=%22252%22%20r=%224%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22382%22%20cy=%22112%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22185%22%20cy=%22213%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22492%22%20cy=%22187%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22521%22%20cy=%2291%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22532%22%20cy=%22151%22%20r=%224%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22485%22%20cy=%22250%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22379%22%20cy=%22165%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22518%22%20cy=%22188%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22352%22%20cy=%22228%22%20r=%223%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Ccircle%20cx=%22294%22%20cy=%22217%22%20r=%225%22%20fill=%22%237be0ff%22%20opacity=%22.8%22/%3E%3Cline%20x1=%22356%22%20y1=%22107%22%20x2=%22556%22%20y2=%22173%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22556%22%20y1=%22173%22%20x2=%22559%22%20y2=%22196%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22559%22%20y1=%22196%22%20x2=%22456%22%20y2=%22109%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22456%22%20y1=%22109%22%20x2=%22252%22%20y2=%22155%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22252%22%20y1=%22155%22%20x2=%22415%22%20y2=%22205%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22415%22%20y1=%22205%22%20x2=%22117%22%20y2=%22230%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22117%22%20y1=%22230%22%20x2=%22389%22%20y2=%22215%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22389%22%20y1=%22215%22%20x2=%2248%22%20y2=%22238%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%2248%22%20y1=%22238%22%20x2=%22235%22%20y2=%22220%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22235%22%20y1=%22220%22%20x2=%22148%22%20y2=%2245%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cline%20x1=%22148%22%20y1=%2245%22%20x2=%2290%22%20y2=%2299%22%20stroke=%22%237be0ff%22%20opacity=%22.35%22/%3E%3Cpath%20d=%22M120%20300%20h360%20l30%2040%20h-420z%22%20fill=%22%23cfd4ee%22/%3E%3Crect%20x=%22150%22%20y=%22150%22%20width=%22300%22%20height=%22150%22%20rx=%2210%22%20fill=%22%231b2347%22/%3E%3Crect%20x=%22164%22%20y=%22164%22%20width=%22272%22%20height=%22122%22%20rx=%226%22%20fill=%22url(%23sc)%22/%3E%3Cpath%20d=%22M180%20262%20l40%20-40%20l34%2026%20l50%20-60%20l44%2038%20l50%20-50%22%20stroke=%22%23fff%22%20stroke-width=%225%22%20fill=%22none%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22/%3E%3Ccircle%20cx=%22300%22%20cy=%22320%22%20r=%225%22%20fill=%22%238a93c4%22/%3E%3C/svg%3E" class="card-img-top" alt="Illustration of a laptop with a rising chart and glowing network lines" width="600" height="400" loading="lazy">
+              <span class="badge bg-primary category-badge">Technology</span>
+              <div class="date-box" aria-label="16 Jan"><span class="date-day">16</span><span class="date-month">Jan</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title mt-2">Tech Innovators Summit</h3>
+              <ul class="list-unstyled event-meta mb-3">
+                <li><i class="bi bi-clock" aria-hidden="true"></i> Sat, 10:00 AM - 5:00 PM</li>
+                <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Chandigarh</li>
+              </ul>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <div><span class="small text-muted d-block">Ticket price</span><span class="price">&#8377;999</span></div>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="card event-card h-100 border-0 shadow-sm">
+            <div class="event-media">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20400%22%20width=%22600%22%20height=%22400%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23ff5c8a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23ffb36b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22600%22%20height=%22400%22%20fill=%22url(%23s)%22/%3E%3Ccircle%20cx=%22300%22%20cy=%22190%22%20r=%2286%22%20fill=%22%23ffe7a8%22/%3E%3Cpath%20d=%22M80%20300%20L110%20160%20H490%20L520%20300z%22%20fill=%22%232a2150%22/%3E%3Crect%20x=%2295%22%20y=%22150%22%20width=%22410%22%20height=%2216%22%20rx=%226%22%20fill=%22%236546D7%22/%3E%3Ccircle%20cx=%22140%22%20cy=%22190%22%20r=%2210%22%20fill=%22%23ff8a45%22/%3E%3Ccircle%20cx=%22190%22%20cy=%22190%22%20r=%2210%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22240%22%20cy=%22190%22%20r=%2210%22%20fill=%22%234be1b0%22/%3E%3Ccircle%20cx=%22290%22%20cy=%22190%22%20r=%2210%22%20fill=%22%23ff5c8a%22/%3E%3Ccircle%20cx=%22340%22%20cy=%22190%22%20r=%2210%22%20fill=%22%237be0ff%22/%3E%3Ccircle%20cx=%22390%22%20cy=%22190%22%20r=%2210%22%20fill=%22%23ff8a45%22/%3E%3Ccircle%20cx=%22440%22%20cy=%22190%22%20r=%2210%22%20fill=%22%23ffd54a%22/%3E%3Cpath%20d=%22M0%20100%20q150%2060%20300%200%20t300%200%22%20stroke=%22%23fff%22%20stroke-width=%223%22%20fill=%22none%22%20opacity=%22.7%22/%3E%3Cpolygon%20points=%2230,100%2042,100%2036,122%22%20fill=%22%23ff5c8a%22/%3E%3Cpolygon%20points=%2268,100%2080,100%2074,122%22%20fill=%22%23ffd54a%22/%3E%3Cpolygon%20points=%22106,100%20118,100%20112,122%22%20fill=%22%234be1b0%22/%3E%3Cpolygon%20points=%22144,100%20156,100%20150,122%22%20fill=%22%23ffffff%22/%3E%3Cpolygon%20points=%22182,100%20194,100%20188,122%22%20fill=%22%23ff5c8a%22/%3E%3Cpolygon%20points=%22220,100%20232,100%20226,122%22%20fill=%22%23ffd54a%22/%3E%3Cpolygon%20points=%22258,100%20270,100%20264,122%22%20fill=%22%234be1b0%22/%3E%3Cpolygon%20points=%22296,100%20308,100%20302,122%22%20fill=%22%23ffffff%22/%3E%3Cpolygon%20points=%22334,100%20346,100%20340,122%22%20fill=%22%23ff5c8a%22/%3E%3Cpolygon%20points=%22372,100%20384,100%20378,122%22%20fill=%22%23ffd54a%22/%3E%3Cpolygon%20points=%22410,100%20422,100%20416,122%22%20fill=%22%234be1b0%22/%3E%3Cpolygon%20points=%22448,100%20460,100%20454,122%22%20fill=%22%23ffffff%22/%3E%3Cpolygon%20points=%22486,100%20498,100%20492,122%22%20fill=%22%23ff5c8a%22/%3E%3Cpolygon%20points=%22524,100%20536,100%20530,122%22%20fill=%22%23ffd54a%22/%3E%3Cpolygon%20points=%22562,100%20574,100%20568,122%22%20fill=%22%234be1b0%22/%3E%3Crect%20y=%22300%22%20width=%22600%22%20height=%22100%22%20fill=%22%23160f2e%22/%3E%3Ccircle%20cx=%22253%22%20cy=%22296%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22240%22%20y=%22306%22%20width=%2226%22%20height=%22124%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22388%22%20cy=%22295%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22375%22%20y=%22305%22%20width=%2226%22%20height=%22125%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2277%22%20cy=%22295%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2264%22%20y=%22305%22%20width=%2226%22%20height=%22125%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M87%20317%20l14%20-34%22%20stroke=%22%230b0818%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22275%22%20cy=%22297%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22262%22%20y=%22307%22%20width=%2226%22%20height=%22123%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M285%20319%20l14%20-34%22%20stroke=%22%230b0818%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22563%22%20cy=%22297%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22550%22%20y=%22307%22%20width=%2226%22%20height=%22123%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22164%22%20cy=%22307%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22151%22%20y=%22317%22%20width=%2226%22%20height=%22113%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22545%22%20cy=%22302%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22532%22%20y=%22312%22%20width=%2226%22%20height=%22118%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2275%22%20cy=%22309%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2262%22%20y=%22319%22%20width=%2226%22%20height=%22111%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2253%22%20cy=%22305%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2240%22%20y=%22315%22%20width=%2226%22%20height=%22115%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22285%22%20cy=%22299%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22272%22%20y=%22309%22%20width=%2226%22%20height=%22121%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22406%22%20cy=%22292%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22393%22%20y=%22302%22%20width=%2226%22%20height=%22128%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22447%22%20cy=%22302%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22434%22%20y=%22312%22%20width=%2226%22%20height=%22118%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22465%22%20cy=%22310%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22452%22%20y=%22320%22%20width=%2226%22%20height=%22110%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22109%22%20cy=%22313%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%2296%22%20y=%22323%22%20width=%2226%22%20height=%22107%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M99%20335%20l-14%20-34%22%20stroke=%22%230b0818%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22274%22%20cy=%22293%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22261%22%20y=%22303%22%20width=%2226%22%20height=%22127%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Cpath%20d=%22M284%20315%20l14%20-34%22%20stroke=%22%230b0818%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22441%22%20cy=%22298%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22428%22%20y=%22308%22%20width=%2226%22%20height=%22122%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22369%22%20cy=%22297%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22356%22%20y=%22307%22%20width=%2226%22%20height=%22123%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%22247%22%20cy=%22304%22%20r=%2211%22%20fill=%22%230b0818%22/%3E%3Crect%20x=%22234%22%20y=%22314%22%20width=%2226%22%20height=%22116%22%20rx=%2212%22%20fill=%22%230b0818%22/%3E%3Ccircle%20cx=%2239%22%20cy=%22344%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%2223%22%20y=%22357%22%20width=%2233%22%20height=%22136%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Ccircle%20cx=%22177%22%20cy=%22341%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22161%22%20y=%22354%22%20width=%2233%22%20height=%22139%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Ccircle%20cx=%22116%22%20cy=%22348%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22100%22%20y=%22361%22%20width=%2233%22%20height=%22132%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Ccircle%20cx=%22283%22%20cy=%22343%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22267%22%20y=%22356%22%20width=%2233%22%20height=%22137%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M293%20365%20l14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22505%22%20cy=%22356%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22489%22%20y=%22369%22%20width=%2233%22%20height=%22124%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M495%20378%20l-14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22430%22%20cy=%22352%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22414%22%20y=%22365%22%20width=%2233%22%20height=%22128%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M440%20374%20l14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22435%22%20cy=%22354%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22419%22%20y=%22367%22%20width=%2233%22%20height=%22126%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M425%20376%20l-14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22396%22%20cy=%22340%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22380%22%20y=%22353%22%20width=%2233%22%20height=%22140%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Ccircle%20cx=%22295%22%20cy=%22329%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22279%22%20y=%22342%22%20width=%2233%22%20height=%22151%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M285%20351%20l-14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22327%22%20cy=%22361%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22311%22%20y=%22374%22%20width=%2233%22%20height=%22119%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M317%20383%20l-14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22212%22%20cy=%22335%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22196%22%20y=%22348%22%20width=%2233%22%20height=%22145%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3Cpath%20d=%22M222%20357%20l14%20-44%22%20stroke=%22%2306040e%22%20stroke-width=%229%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22169%22%20cy=%22359%22%20r=%2214%22%20fill=%22%2306040e%22/%3E%3Crect%20x=%22153%22%20y=%22372%22%20width=%2233%22%20height=%22121%22%20rx=%2215%22%20fill=%22%2306040e%22/%3E%3C/svg%3E" class="card-img-top" alt="Illustration of a festival stage at sunset with a cheering crowd" width="600" height="400" loading="lazy">
+              <span class="badge bg-secondary category-badge">Music</span>
+              <div class="date-box" aria-label="12 Feb"><span class="date-day">12</span><span class="date-month">Feb</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title mt-2">Summer Music Festival</h3>
+              <ul class="list-unstyled event-meta mb-3">
+                <li><i class="bi bi-clock" aria-hidden="true"></i> Sat, 4:00 PM - 11:00 PM</li>
+                <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Delhi</li>
+              </ul>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <div><span class="small text-muted d-block">Ticket price</span><span class="price">&#8377;1,499</span></div>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="card event-card h-100 border-0 shadow-sm">
+            <div class="event-media">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20400%22%20width=%22600%22%20height=%22400%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%236546D7%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%239d8af0%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22600%22%20height=%22400%22%20fill=%22url(%23s)%22/%3E%3Crect%20x=%22120%22%20y=%2250%22%20width=%22360%22%20height=%22190%22%20rx=%2210%22%20fill=%22%23ffffff%22/%3E%3Crect%20x=%22150%22%20y=%22170%22%20width=%2242%22%20height=%2240%22%20rx=%225%22%20fill=%22%23cfc6f7%22/%3E%3Crect%20x=%22212%22%20y=%22140%22%20width=%2242%22%20height=%2270%22%20rx=%225%22%20fill=%22%23a899ef%22/%3E%3Crect%20x=%22274%22%20y=%22110%22%20width=%2242%22%20height=%22100%22%20rx=%225%22%20fill=%22%238369e3%22/%3E%3Crect%20x=%22336%22%20y=%2280%22%20width=%2242%22%20height=%22130%22%20rx=%225%22%20fill=%22%236546D7%22/%3E%3Crect%20x=%22398%22%20y=%2260%22%20width=%2242%22%20height=%22150%22%20rx=%225%22%20fill=%22%23ff8a45%22/%3E%3Cpath%20d=%22M150%20150%20l80%20-30%20l80%20-20%20l120%20-40%22%20stroke=%22%23211d35%22%20stroke-width=%224%22%20fill=%22none%22%20stroke-dasharray=%221%209%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22300%22%20cy=%22262%22%20r=%2212%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22286%22%20y=%22276%22%20width=%2228%22%20height=%2260%22%20rx=%2210%22%20fill=%22%23211d35%22/%3E%3Crect%20y=%22320%22%20width=%22600%22%20height=%2280%22%20fill=%22%232a2150%22/%3E%3Ccircle%20cx=%22251%22%20cy=%22301%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22237%22%20y=%22312%22%20width=%2228%22%20height=%22119%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Cpath%20d=%22M261%20323%20l14%20-37%22%20stroke=%22%2313102a%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22500%22%20cy=%22306%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22486%22%20y=%22317%22%20width=%2228%22%20height=%22114%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Cpath%20d=%22M490%20328%20l-14%20-37%22%20stroke=%22%2313102a%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22421%22%20cy=%22293%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22407%22%20y=%22304%22%20width=%2228%22%20height=%22127%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%2270%22%20cy=%22303%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%2256%22%20y=%22314%22%20width=%2228%22%20height=%22117%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%22378%22%20cy=%22302%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22364%22%20y=%22313%22%20width=%2228%22%20height=%22118%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%22118%22%20cy=%22302%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22104%22%20y=%22313%22%20width=%2228%22%20height=%22118%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Cpath%20d=%22M108%20324%20l-14%20-37%22%20stroke=%22%2313102a%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22276%22%20cy=%22285%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22262%22%20y=%22296%22%20width=%2228%22%20height=%22135%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Cpath%20d=%22M266%20307%20l-14%20-37%22%20stroke=%22%2313102a%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22327%22%20cy=%22301%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22313%22%20y=%22312%22%20width=%2228%22%20height=%22119%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%22391%22%20cy=%22308%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22377%22%20y=%22319%22%20width=%2228%22%20height=%22112%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%22355%22%20cy=%22289%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22341%22%20y=%22300%22%20width=%2228%22%20height=%22131%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Cpath%20d=%22M345%20311%20l-14%20-37%22%20stroke=%22%2313102a%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22192%22%20cy=%22303%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22178%22%20y=%22314%22%20width=%2228%22%20height=%22117%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%22101%22%20cy=%22284%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%2287%22%20y=%22295%22%20width=%2228%22%20height=%22136%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Ccircle%20cx=%22570%22%20cy=%22284%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22556%22%20y=%22295%22%20width=%2228%22%20height=%22136%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3Cpath%20d=%22M580%20306%20l14%20-37%22%20stroke=%22%2313102a%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22329%22%20cy=%22283%22%20r=%2212%22%20fill=%22%2313102a%22/%3E%3Crect%20x=%22315%22%20y=%22294%22%20width=%2228%22%20height=%22137%22%20rx=%2213%22%20fill=%22%2313102a%22/%3E%3C/svg%3E" class="card-img-top" alt="Illustration of a presenter in front of a growth chart" width="600" height="400" loading="lazy">
+              <span class="badge bg-info text-dark category-badge">Business</span>
+              <div class="date-box" aria-label="23 Jan"><span class="date-day">23</span><span class="date-month">Jan</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title mt-2">Startup Growth Conference</h3>
+              <ul class="list-unstyled event-meta mb-3">
+                <li><i class="bi bi-clock" aria-hidden="true"></i> Sat, 9:30 AM - 4:30 PM</li>
+                <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Gurugram</li>
+              </ul>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <div><span class="small text-muted d-block">Ticket price</span><span class="price">&#8377;1,999</span></div>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="card event-card h-100 border-0 shadow-sm">
+            <div class="event-media">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20400%22%20width=%22600%22%20height=%22400%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%238fd3ff%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23e9f7ff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22600%22%20height=%22400%22%20fill=%22url(%23s)%22/%3E%3Ccircle%20cx=%22480%22%20cy=%2290%22%20r=%2240%22%20fill=%22%23fff4cc%22/%3E%3Cpath%20d=%22M0%20250%20q150%20-60%20300%20-10%20t300%20-20%20V400%20H0z%22%20fill=%22%233aa86b%22/%3E%3Cpath%20d=%22M-20%20400%20L260%20250%20H340%20L640%20400z%22%20fill=%22%235a5a6e%22/%3E%3Cpath%20d=%22M300%20400%20L300%20250%22%20stroke=%22%23fff%22%20stroke-width=%224%22%20stroke-dasharray=%2214%2012%22/%3E%3Crect%20x=%22170%22%20y=%22150%22%20width=%2214%22%20height=%22110%22%20fill=%22%23211d35%22/%3E%3Crect%20x=%22416%22%20y=%22150%22%20width=%2214%22%20height=%22110%22%20fill=%22%23211d35%22/%3E%3Crect%20x=%22160%22%20y=%22130%22%20width=%22280%22%20height=%2242%22%20rx=%228%22%20fill=%22%236546D7%22/%3E%3Crect%20x=%22180%22%20y=%22145%22%20width=%22240%22%20height=%2212%22%20rx=%224%22%20fill=%22%23ffffff%22%20opacity=%22.85%22/%3E%3Ccircle%20cx=%22210%22%20cy=%22294%22%20r=%2210%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22201%22%20y=%22306%22%20width=%2218%22%20height=%2234%22%20rx=%228%22%20fill=%22%23ff8a45%22/%3E%3Cpath%20d=%22M204%20340%20l-10%2028%20M216%20340%20l12%2024%20M201%20314%20l-14%2014%20M219%20314%20l14%2010%22%20stroke=%22%23211d35%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22300%22%20cy=%22264%22%20r=%2210%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22291%22%20y=%22276%22%20width=%2218%22%20height=%2234%22%20rx=%228%22%20fill=%22%232a7bff%22/%3E%3Cpath%20d=%22M294%20310%20l-10%2028%20M306%20310%20l12%2024%20M291%20284%20l-14%2014%20M309%20284%20l14%2010%22%20stroke=%22%23211d35%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22390%22%20cy=%22299%22%20r=%2210%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22381%22%20y=%22311%22%20width=%2218%22%20height=%2234%22%20rx=%228%22%20fill=%22%23e8365d%22/%3E%3Cpath%20d=%22M384%20345%20l-10%2028%20M396%20345%20l12%2024%20M381%20319%20l-14%2014%20M399%20319%20l14%2010%22%20stroke=%22%23211d35%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22255%22%20cy=%22324%22%20r=%2210%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22246%22%20y=%22336%22%20width=%2218%22%20height=%2234%22%20rx=%228%22%20fill=%22%2322b573%22/%3E%3Cpath%20d=%22M249%20370%20l-10%2028%20M261%20370%20l12%2024%20M246%20344%20l-14%2014%20M264%20344%20l14%2010%22%20stroke=%22%23211d35%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22345%22%20cy=%22329%22%20r=%2210%22%20fill=%22%23ffd9b8%22/%3E%3Crect%20x=%22336%22%20y=%22341%22%20width=%2218%22%20height=%2234%22%20rx=%228%22%20fill=%22%23ffd54a%22/%3E%3Cpath%20d=%22M339%20375%20l-10%2028%20M351%20375%20l12%2024%20M336%20349%20l-14%2014%20M354%20349%20l14%2010%22%20stroke=%22%23211d35%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3C/svg%3E" class="card-img-top" alt="Illustration of runners passing under a start arch" width="600" height="400" loading="lazy">
+              <span class="badge bg-success category-badge">Sports</span>
+              <div class="date-box" aria-label="27 Dec"><span class="date-day">27</span><span class="date-month">Dec</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title mt-2">City Marathon 2026</h3>
+              <ul class="list-unstyled event-meta mb-3">
+                <li><i class="bi bi-clock" aria-hidden="true"></i> Sun, 6:00 AM - 11:00 AM</li>
+                <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Chandigarh</li>
+              </ul>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <div><span class="small text-muted d-block">Ticket price</span><span class="price">&#8377;499</span></div>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="card event-card h-100 border-0 shadow-sm">
+            <div class="event-media">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20400%22%20width=%22600%22%20height=%22400%22%3E%3Cdefs%3E%3C/defs%3E%3Crect%20width=%22600%22%20height=%22400%22%20fill=%22%23f1ecff%22/%3E%3Crect%20y=%22320%22%20width=%22600%22%20height=%2280%22%20fill=%22%23d9d0f5%22/%3E%3Crect%20x=%2260%22%20y=%2270%22%20width=%22150%22%20height=%22190%22%20fill=%22%23211d35%22/%3E%3Crect%20x=%2270%22%20y=%2280%22%20width=%22130%22%20height=%22170%22%20fill=%22%23ff8a45%22/%3E%3Ccircle%20cx=%22120.0%22%20cy=%22146.0%22%20r=%2233.0%22%20fill=%22%236546D7%22/%3E%3Cpath%20d=%22M70%20250%20q45.0%20-76.0%20130%20-28.5%20v28.5z%22%20fill=%22%236546D7%22%20opacity=%22.7%22/%3E%3Crect%20x=%22240%22%20y=%2250%22%20width=%22130%22%20height=%22150%22%20fill=%22%23211d35%22/%3E%3Crect%20x=%22250%22%20y=%2260%22%20width=%22110%22%20height=%22130%22%20fill=%22%2322b573%22/%3E%3Ccircle%20cx=%22292.0%22%20cy=%22110.0%22%20r=%2228.6%22%20fill=%22%23ffd54a%22/%3E%3Cpath%20d=%22M250%20190%20q39.0%20-60.0%20110%20-22.5%20v22.5z%22%20fill=%22%23ffd54a%22%20opacity=%22.7%22/%3E%3Crect%20x=%22410%22%20y=%2280%22%20width=%22130%22%20height=%22190%22%20fill=%22%23211d35%22/%3E%3Crect%20x=%22420%22%20y=%2290%22%20width=%22110%22%20height=%22170%22%20fill=%22%23e8365d%22/%3E%3Ccircle%20cx=%22462.0%22%20cy=%22156.0%22%20r=%2228.6%22%20fill=%22%232a7bff%22/%3E%3Cpath%20d=%22M420%20260%20q39.0%20-76.0%20110%20-28.5%20v28.5z%22%20fill=%22%232a7bff%22%20opacity=%22.7%22/%3E%3Cpath%20d=%22M300%20400%20v-60%22%20stroke=%22%23211d35%22%20stroke-width=%228%22/%3E%3Ccircle%20cx=%22300%22%20cy=%22292%22%20r=%2230%22%20fill=%22%236546D7%22/%3E%3Cpath%20d=%22M300%20262%20l8%2018%20l20%202%20l-15%2013%20l5%2020%20l-18%20-10%20l-18%2010%20l5%20-20%20l-15%20-13%20l20%20-2z%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22135%22%20cy=%2240%22%20r=%225%22%20fill=%22%23211d35%22/%3E%3Cline%20x1=%22135%22%20y1=%2245%22%20x2=%22135%22%20y2=%2270%22%20stroke=%22%23211d35%22%20opacity=%22.4%22/%3E%3Ccircle%20cx=%22305%22%20cy=%2240%22%20r=%225%22%20fill=%22%23211d35%22/%3E%3Cline%20x1=%22305%22%20y1=%2245%22%20x2=%22305%22%20y2=%2250%22%20stroke=%22%23211d35%22%20opacity=%22.4%22/%3E%3Ccircle%20cx=%22475%22%20cy=%2240%22%20r=%225%22%20fill=%22%23211d35%22/%3E%3Cline%20x1=%22475%22%20y1=%2245%22%20x2=%22475%22%20y2=%2280%22%20stroke=%22%23211d35%22%20opacity=%22.4%22/%3E%3C/svg%3E" class="card-img-top" alt="Illustration of framed colourful paintings in a gallery" width="600" height="400" loading="lazy">
+              <span class="badge bg-danger category-badge">Art</span>
+              <div class="date-box" aria-label="06 Feb"><span class="date-day">06</span><span class="date-month">Feb</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title mt-2">Creative Arts Exhibition</h3>
+              <ul class="list-unstyled event-meta mb-3">
+                <li><i class="bi bi-clock" aria-hidden="true"></i> Sat, 11:00 AM - 8:00 PM</li>
+                <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Jaipur</li>
+              </ul>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <div><span class="small text-muted d-block">Ticket price</span><span class="price">&#8377;299</span></div>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <article class="card event-card h-100 border-0 shadow-sm">
+            <div class="event-media">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20600%20400%22%20width=%22600%22%20height=%22400%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%232a1d4a%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23a3438f%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22600%22%20height=%22400%22%20fill=%22url(%23s)%22/%3E%3Ccircle%20cx=%2260%22%20cy=%2260%22%20r=%229%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22150%22%20cy=%2290%22%20r=%229%22%20fill=%22%23ff5c8a%22/%3E%3Ccircle%20cx=%22250%22%20cy=%2255%22%20r=%229%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22350%22%20cy=%2295%22%20r=%229%22%20fill=%22%23ff5c8a%22/%3E%3Ccircle%20cx=%22450%22%20cy=%2258%22%20r=%229%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22540%22%20cy=%2288%22%20r=%229%22%20fill=%22%23ff5c8a%22/%3E%3Cpath%20d=%22M0%2040%20q150%2060%20300%2020%20t300%2030%22%20stroke=%22%23fff%22%20stroke-width=%222%22%20fill=%22none%22%20opacity=%22.6%22/%3E%3Crect%20x=%2230%22%20y=%22190%22%20width=%22160%22%20height=%22150%22%20fill=%22%232a1d4a%22/%3E%3Crect%20x=%2230%22%20y=%22150%22%20width=%22160%22%20height=%2250%22%20fill=%22%23e8365d%22/%3E%3Crect%20x=%2230%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%2262%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%2294%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22126%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22158%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Cpath%20d=%22M30%20200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%22%20fill=%22%23e8365d%22/%3E%3Crect%20x=%2245%22%20y=%22270%22%20width=%22130%22%20height=%2214%22%20fill=%22%236b4a2a%22/%3E%3Ccircle%20cx=%2275%22%20cy=%22258%22%20r=%2214%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22115%22%20cy=%22256%22%20r=%2216%22%20fill=%22%23ff8a45%22/%3E%3Ccircle%20cx=%22150%22%20cy=%22258%22%20r=%2213%22%20fill=%22%23e8365d%22/%3E%3Crect%20x=%22220%22%20y=%22190%22%20width=%22160%22%20height=%22150%22%20fill=%22%232a1d4a%22/%3E%3Crect%20x=%22220%22%20y=%22150%22%20width=%22160%22%20height=%2250%22%20fill=%22%2322b573%22/%3E%3Crect%20x=%22220%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22252%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22284%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22316%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22348%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Cpath%20d=%22M220%20200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%22%20fill=%22%2322b573%22/%3E%3Crect%20x=%22235%22%20y=%22270%22%20width=%22130%22%20height=%2214%22%20fill=%22%236b4a2a%22/%3E%3Ccircle%20cx=%22265%22%20cy=%22258%22%20r=%2214%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22305%22%20cy=%22256%22%20r=%2216%22%20fill=%22%23ff8a45%22/%3E%3Ccircle%20cx=%22340%22%20cy=%22258%22%20r=%2213%22%20fill=%22%23e8365d%22/%3E%3Crect%20x=%22410%22%20y=%22190%22%20width=%22160%22%20height=%22150%22%20fill=%22%232a1d4a%22/%3E%3Crect%20x=%22410%22%20y=%22150%22%20width=%22160%22%20height=%2250%22%20fill=%22%23ff8a45%22/%3E%3Crect%20x=%22410%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22442%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22474%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22506%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Crect%20x=%22538%22%20y=%22150%22%20width=%2216%22%20height=%2250%22%20fill=%22%23fff%22%20opacity=%22.9%22/%3E%3Cpath%20d=%22M410%20200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%20q8%2014%2016%200%22%20fill=%22%23ff8a45%22/%3E%3Crect%20x=%22425%22%20y=%22270%22%20width=%22130%22%20height=%2214%22%20fill=%22%236b4a2a%22/%3E%3Ccircle%20cx=%22455%22%20cy=%22258%22%20r=%2214%22%20fill=%22%23ffd54a%22/%3E%3Ccircle%20cx=%22495%22%20cy=%22256%22%20r=%2216%22%20fill=%22%23ff8a45%22/%3E%3Ccircle%20cx=%22530%22%20cy=%22258%22%20r=%2213%22%20fill=%22%23e8365d%22/%3E%3Crect%20y=%22340%22%20width=%22600%22%20height=%2260%22%20fill=%22%231a1230%22/%3E%3Ccircle%20cx=%2292%22%20cy=%22324%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%2281%22%20y=%22333%22%20width=%2223%22%20height=%22116%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%2247%22%20cy=%22339%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%2236%22%20y=%22348%22%20width=%2223%22%20height=%22101%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Cpath%20d=%22M57%20361%20l14%20-30%22%20stroke=%22%230a0716%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22392%22%20cy=%22329%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%22381%22%20y=%22338%22%20width=%2223%22%20height=%22111%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%22289%22%20cy=%22324%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%22278%22%20y=%22333%22%20width=%2223%22%20height=%22116%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%22433%22%20cy=%22322%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%22422%22%20y=%22331%22%20width=%2223%22%20height=%22118%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%22106%22%20cy=%22333%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%2295%22%20y=%22342%22%20width=%2223%22%20height=%22107%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%22281%22%20cy=%22318%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%22270%22%20y=%22327%22%20width=%2223%22%20height=%22122%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%22100%22%20cy=%22326%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%2289%22%20y=%22335%22%20width=%2223%22%20height=%22114%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Cpath%20d=%22M90%20348%20l-14%20-30%22%20stroke=%22%230a0716%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22380%22%20cy=%22326%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%22369%22%20y=%22335%22%20width=%2223%22%20height=%22114%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Ccircle%20cx=%22465%22%20cy=%22317%22%20r=%229%22%20fill=%22%230a0716%22/%3E%3Crect%20x=%22454%22%20y=%22326%22%20width=%2223%22%20height=%22123%22%20rx=%2210%22%20fill=%22%230a0716%22/%3E%3Cpath%20d=%22M455%20339%20l-14%20-30%22%20stroke=%22%230a0716%22%20stroke-width=%226%22%20stroke-linecap=%22round%22/%3E%3C/svg%3E" class="card-img-top" alt="Illustration of colourful food stalls under string lights" width="600" height="400" loading="lazy">
+              <span class="badge bg-warning text-dark category-badge">Food</span>
+              <div class="date-box" aria-label="20 Feb"><span class="date-day">20</span><span class="date-month">Feb</span></div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5 card-title mt-2">Street Food Carnival</h3>
+              <ul class="list-unstyled event-meta mb-3">
+                <li><i class="bi bi-clock" aria-hidden="true"></i> Sun, 12:00 PM - 10:00 PM</li>
+                <li><i class="bi bi-geo-alt" aria-hidden="true"></i> Ambala</li>
+              </ul>
+              <div class="d-flex justify-content-between align-items-center mt-auto pt-3 border-top">
+                <div><span class="small text-muted d-block">Ticket price</span><span class="price">&#8377;199</span></div>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="py-5">
+      <div class="container">
+        <div class="featured rounded-4 overflow-hidden shadow">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-6">
+              <img src="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20800%20600%22%20width=%22800%22%20height=%22600%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22s%22%20x1=%220%22%20y1=%220%22%20x2=%220%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23211d35%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%236546D7%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22800%22%20height=%22600%22%20fill=%22url(%23s)%22/%3E%3Ccircle%20cx=%22331%22%20cy=%2277%22%20r=%2235%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%2274%22%20cy=%22274%22%20r=%2216%22%20fill=%22%23ff5c8a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22596%22%20cy=%2229%22%20r=%2242%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%2238%22%20cy=%2244%22%20r=%2237%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%2271%22%20cy=%22123%22%20r=%2215%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%2260%22%20cy=%22289%22%20r=%2217%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22645%22%20cy=%22321%22%20r=%2213%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%2250%22%20cy=%22113%22%20r=%2212%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22296%22%20cy=%22214%22%20r=%2219%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22584%22%20cy=%22157%22%20r=%2245%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22105%22%20cy=%22297%22%20r=%2246%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22381%22%20cy=%2249%22%20r=%2245%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22577%22%20cy=%2230%22%20r=%2223%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22696%22%20cy=%22272%22%20r=%2237%22%20fill=%22%23ff5c8a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22476%22%20cy=%22299%22%20r=%2239%22%20fill=%22%23ff5c8a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22306%22%20cy=%22127%22%20r=%2221%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%2283%22%20cy=%22294%22%20r=%2229%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22351%22%20cy=%22229%22%20r=%2228%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22120%22%20cy=%22262%22%20r=%2236%22%20fill=%22%23ffd54a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22775%22%20cy=%22175%22%20r=%2219%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22431%22%20cy=%2220%22%20r=%2214%22%20fill=%22%23ff5c8a%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22348%22%20cy=%22355%22%20r=%2232%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22593%22%20cy=%22233%22%20r=%2214%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22276%22%20cy=%22242%22%20r=%2214%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22748%22%20cy=%22359%22%20r=%2229%22%20fill=%22%237be0ff%22%20opacity=%22.18%22/%3E%3Ccircle%20cx=%22291%22%20cy=%22197%22%20r=%2232%22%20fill=%22%23ff8a45%22%20opacity=%22.18%22/%3E%3Cpolygon%20points=%22100,0%20140,0%20290,430%2070,430%22%20fill=%22%23fff%22%20opacity=%22.12%22/%3E%3Cpolygon%20points=%22320,0%20360,0%20420,430%20200,430%22%20fill=%22%23fff%22%20opacity=%22.12%22/%3E%3Cpolygon%20points=%22540,0%20580,0%20690,430%20470,430%22%20fill=%22%23fff%22%20opacity=%22.12%22/%3E%3Cpolygon%20points=%22700,0%20740,0%20750,430%20530,430%22%20fill=%22%23fff%22%20opacity=%22.12%22/%3E%3Cellipse%20cx=%22400%22%20cy=%22440%22%20rx=%22300%22%20ry=%2234%22%20fill=%22%23ff8a45%22%20opacity=%22.55%22/%3E%3Crect%20x=%22392%22%20y=%22250%22%20width=%2216%22%20height=%22190%22%20fill=%22%23cfd4ee%22/%3E%3Cellipse%20cx=%22400%22%20cy=%22226%22%20rx=%2230%22%20ry=%2240%22%20fill=%22%23e8ecff%22/%3E%3Cpath%20d=%22M372%20226%20h56%22%20stroke=%22%238a93c4%22%20stroke-width=%224%22/%3E%3Ccircle%20cx=%22400%22%20cy=%22232%22%20r=%2236%22%20fill=%22none%22%20stroke=%22%23fff%22%20stroke-width=%223%22%20opacity=%22.5%22/%3E%3Crect%20y=%22440%22%20width=%22800%22%20height=%22160%22%20fill=%22%23120d26%22/%3E%3Ccircle%20cx=%22482%22%20cy=%22454%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22467%22%20y=%22466%22%20width=%2231%22%20height=%22126%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M472%20476%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22515%22%20cy=%22464%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22500%22%20y=%22476%22%20width=%2231%22%20height=%22116%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M525%20486%20l14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22142%22%20cy=%22442%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22127%22%20y=%22454%22%20width=%2231%22%20height=%22138%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M152%20464%20l14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22518%22%20cy=%22463%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22503%22%20y=%22475%22%20width=%2231%22%20height=%22117%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M528%20485%20l14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22572%22%20cy=%22457%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22557%22%20y=%22469%22%20width=%2231%22%20height=%22123%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22450%22%20cy=%22438%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22435%22%20y=%22450%22%20width=%2231%22%20height=%22142%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22733%22%20cy=%22452%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22718%22%20y=%22464%22%20width=%2231%22%20height=%22128%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22709%22%20cy=%22437%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22694%22%20y=%22449%22%20width=%2231%22%20height=%22143%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M699%20459%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22164%22%20cy=%22463%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22149%22%20y=%22475%22%20width=%2231%22%20height=%22117%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M154%20485%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22684%22%20cy=%22458%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22669%22%20y=%22470%22%20width=%2231%22%20height=%22122%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M674%20480%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22279%22%20cy=%22456%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22264%22%20y=%22468%22%20width=%2231%22%20height=%22124%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M289%20478%20l14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22557%22%20cy=%22454%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22542%22%20y=%22466%22%20width=%2231%22%20height=%22126%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22336%22%20cy=%22461%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22321%22%20y=%22473%22%20width=%2231%22%20height=%22119%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22537%22%20cy=%22446%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22522%22%20y=%22458%22%20width=%2231%22%20height=%22134%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22767%22%20cy=%22464%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22752%22%20y=%22476%22%20width=%2231%22%20height=%22116%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22706%22%20cy=%22440%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22691%22%20y=%22452%22%20width=%2231%22%20height=%22140%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22417%22%20cy=%22453%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22402%22%20y=%22465%22%20width=%2231%22%20height=%22127%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M427%20475%20l14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22659%22%20cy=%22453%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22644%22%20y=%22465%22%20width=%2231%22%20height=%22127%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M649%20475%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22223%22%20cy=%22451%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22208%22%20y=%22463%22%20width=%2231%22%20height=%22129%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M233%20473%20l14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22625%22%20cy=%22464%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22610%22%20y=%22476%22%20width=%2231%22%20height=%22116%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M615%20486%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22559%22%20cy=%22462%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22544%22%20y=%22474%22%20width=%2231%22%20height=%22118%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Ccircle%20cx=%22638%22%20cy=%22465%22%20r=%2213%22%20fill=%22%23080614%22/%3E%3Crect%20x=%22623%22%20y=%22477%22%20width=%2231%22%20height=%22115%22%20rx=%2214%22%20fill=%22%23080614%22/%3E%3Cpath%20d=%22M628%20487%20l-14%20-40%22%20stroke=%22%23080614%22%20stroke-width=%228%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22638%22%20cy=%22493%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22618%22%20y=%22509%22%20width=%2241%22%20height=%22157%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Cpath%20d=%22M648%20515%20l14%20-54%22%20stroke=%22%2305030c%22%20stroke-width=%2211%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22365%22%20cy=%22479%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22345%22%20y=%22495%22%20width=%2241%22%20height=%22171%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Cpath%20d=%22M355%20501%20l-14%20-54%22%20stroke=%22%2305030c%22%20stroke-width=%2211%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22128%22%20cy=%22486%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22108%22%20y=%22502%22%20width=%2241%22%20height=%22164%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22487%22%20cy=%22487%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22467%22%20y=%22503%22%20width=%2241%22%20height=%22163%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%2297%22%20cy=%22508%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%2277%22%20y=%22524%22%20width=%2241%22%20height=%22142%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Cpath%20d=%22M107%20530%20l14%20-54%22%20stroke=%22%2305030c%22%20stroke-width=%2211%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22768%22%20cy=%22501%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22748%22%20y=%22517%22%20width=%2241%22%20height=%22149%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22718%22%20cy=%22507%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22698%22%20y=%22523%22%20width=%2241%22%20height=%22143%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22220%22%20cy=%22484%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22200%22%20y=%22500%22%20width=%2241%22%20height=%22166%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Cpath%20d=%22M210%20506%20l-14%20-54%22%20stroke=%22%2305030c%22%20stroke-width=%2211%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22786%22%20cy=%22484%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22766%22%20y=%22500%22%20width=%2241%22%20height=%22166%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Cpath%20d=%22M776%20506%20l-14%20-54%22%20stroke=%22%2305030c%22%20stroke-width=%2211%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20cx=%22722%22%20cy=%22501%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22702%22%20y=%22517%22%20width=%2241%22%20height=%22149%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22181%22%20cy=%22495%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22161%22%20y=%22511%22%20width=%2241%22%20height=%22155%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22555%22%20cy=%22483%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22535%22%20y=%22499%22%20width=%2241%22%20height=%22167%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22347%22%20cy=%22503%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22327%22%20y=%22519%22%20width=%2241%22%20height=%22147%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3Ccircle%20cx=%22786%22%20cy=%22505%22%20r=%2217%22%20fill=%22%2305030c%22/%3E%3Crect%20x=%22766%22%20y=%22521%22%20width=%2241%22%20height=%22145%22%20rx=%2219%22%20fill=%22%2305030c%22/%3E%3C/svg%3E" class="featured-img" alt="Illustration of a microphone on a stage with colourful lights" width="800" height="600" loading="lazy">
+            </div>
+            <div class="col-lg-6">
+              <div class="p-4 p-lg-5 h-100 d-flex flex-column justify-content-center">
+                <span class="badge bg-secondary align-self-start mb-3"><i class="bi bi-stars" aria-hidden="true"></i> Event of the Month</span>
+                <h2 class="fw-bold mb-3">Winter Lights Music Gala</h2>
+                <p class="text-muted mb-4">An unforgettable night of live performances, light shows and food stalls. Bring your friends and celebrate the season with the region's best artists.</p>
+                <ul class="list-unstyled featured-meta mb-4">
+                  <li><i class="bi bi-calendar3" aria-hidden="true"></i> <strong>Date:</strong> Saturday, 30 January 2027</li>
+                  <li><i class="bi bi-geo-alt" aria-hidden="true"></i> <strong>Venue:</strong> Open Air Arena, Delhi</li>
+                  <li><i class="bi bi-ticket-perforated" aria-hidden="true"></i> <strong>Ticket price:</strong> <span class="price">&#8377;1,299</span> onwards</li>
+                </ul>
+                <div><a href="#" class="btn btn-primary btn-lg">Book Tickets</a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Why Choose Eventify?</h2>
+          <p class="text-muted">Everything you need to find, book and enjoy events in one place.</p>
+        </div>
+        <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card text-center h-100">
+            <span class="icon-circle icon-circle-lg mb-3"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
+            <h3 class="h5">Easy Online Registration</h3>
+            <p class="text-muted mb-0">Sign up for any event in a few taps, with no queues.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card text-center h-100">
+            <span class="icon-circle icon-circle-lg mb-3"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+            <h3 class="h5">Verified Event Organizers</h3>
+            <p class="text-muted mb-0">Every host is checked so you can book with confidence.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card text-center h-100">
+            <span class="icon-circle icon-circle-lg mb-3"><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i></span>
+            <h3 class="h5">Multiple Event Categories</h3>
+            <p class="text-muted mb-0">From concerts to conferences, find what suits you.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="why-card text-center h-100">
+            <span class="icon-circle icon-circle-lg mb-3"><i class="bi bi-shield-lock" aria-hidden="true"></i></span>
+            <h3 class="h5">Secure Ticket Booking</h3>
+            <p class="text-muted mb-0">Protected payments and instant digital tickets.</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="organizer" class="organizer text-white py-5">
+      <div class="container text-center py-lg-4">
+        <h2 class="display-6 fw-bold mb-3">Have an Event to Organize?</h2>
+        <p class="lead mb-4 mx-auto organizer-text">Bring your ideas to life. Create, promote, and manage your events with Eventify.</p>
+        <a href="#" class="btn btn-secondary btn-lg">Start Organizing</a>
+      </div>
+    </section>
+
+    
+    <section class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 text-center">
+            <h2 class="section-title">Never Miss an Event!</h2>
+            <p class="text-muted mb-4">Subscribe to get new events, early-bird offers and ticket alerts straight to your inbox.</p>
+            <form action="#" method="post">
+              <div class="input-group input-group-lg">
+                <input type="email" id="newsletterEmail" name="email" class="form-control" placeholder="Enter your email address" aria-label="Email address" required>
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer id="contact" class="site-footer text-white pt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand fw-bold fs-4 text-white text-decoration-none" href="#home">
+            <i class="bi bi-calendar-event-fill text-secondary" aria-hidden="true"></i> Eventify
+          </a>
+          <p class="mt-3 footer-text">We organize corporate events, music festivals, workshops, conferences and social gatherings, and make them easy to find and book.</p>
+        </div>
+        <div class="col-lg-2 col-md-6 col-6">
+          <h3 class="h6 text-uppercase footer-heading">Quick Links</h3>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Explore Events</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6 col-6">
+          <h3 class="h6 text-uppercase footer-heading">Event Categories</h3>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#categories">Music &amp; Concerts</a></li>
+            <li><a href="#categories">Technology &amp; Workshops</a></li>
+            <li><a href="#categories">Business Conferences</a></li>
+            <li><a href="#categories">Sports Events</a></li>
+            <li><a href="#categories">Art &amp; Entertainment</a></li>
+            <li><a href="#categories">Food Festivals</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h3 class="h6 text-uppercase footer-heading">Contact Info</h3>
+          <ul class="list-unstyled footer-text">
+            <li class="mb-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i> hello@eventify.example</li>
+            <li class="mb-2"><i class="bi bi-telephone me-2" aria-hidden="true"></i> +91 00000 00000</li>
+            <li class="mb-3"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i> Chandigarh, India</li>
+          </ul>
+          <div class="d-flex gap-2 social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-center mt-5 py-3">
+        <small>&copy; 2026 Eventify. All rights reserved. Practice project: events, dates and prices are fictional.</small>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
